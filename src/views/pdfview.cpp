@@ -14,7 +14,6 @@
 #include "ui/window.h"
 
 #include <algorithm>
-#include <cctype>
 #include <cmath>
 #include <limits>
 #include <tuple>
@@ -129,7 +128,7 @@ static bool opensOutside(const std::string& uri)
     for (const char c : uri) {
         if (c == ':')
             break;
-        scheme += char(std::tolower(static_cast<unsigned char>(c)));
+        scheme += base::strings::toAsciiLower(c);
     }
     return uri.size() > scheme.size() && (scheme == "http" || scheme == "https" || scheme == "mailto");
 }
