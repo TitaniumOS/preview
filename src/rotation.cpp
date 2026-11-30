@@ -20,7 +20,7 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
-using namespace cutefish;
+using namespace titanium;
 namespace fs = std::filesystem;
 
 namespace rotation {

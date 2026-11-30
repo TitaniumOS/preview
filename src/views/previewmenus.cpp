@@ -18,9 +18,9 @@
 #include <filesystem>
 
 
-using namespace cutefish;
-using cutefish::i18n::tr;
-using cutefish::i18n::trc;
+using namespace titanium;
+using titanium::i18n::tr;
+using titanium::i18n::trc;
 
 void PreviewWindow::buildMainMenu()
 {

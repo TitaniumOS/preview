@@ -16,9 +16,9 @@
 #include <algorithm>
 #include <filesystem>
 
-using namespace cutefish;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
+using namespace titanium;
+using titanium::i18n::format;
+using titanium::i18n::tr;
 using ui::rounding::centeredStart;
 
 static constexpr double kCardInset = 12;

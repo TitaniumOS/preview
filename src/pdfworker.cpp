@@ -3,9 +3,9 @@
 
 #include "pdfworker.h"
 
-#include "cutefish/pdf/document.h"
+#include "titanium/pdf/document.h"
 
-using namespace cutefish;
+using namespace titanium;
 
 PdfWorker::PdfWorker()
     : m_thread([this] { threadMain(); })

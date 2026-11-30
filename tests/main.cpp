@@ -11,8 +11,8 @@
 int main(int argc, char** argv)
 {
     testing::InitGoogleTest(&argc, argv);
-    cutefish::ui::Application application(argc, argv, cutefish::ui::Application::Platform::Headless);
+    titanium::ui::Application application(argc, argv, titanium::ui::Application::Platform::Headless);
     for (const auto& [name, svg] : embeddedIcons())
-        cutefish::ui::Icon::registerGlyph(std::string(name), std::string(svg));
+        titanium::ui::Icon::registerGlyph(std::string(name), std::string(svg));
     return RUN_ALL_TESTS();
 }
