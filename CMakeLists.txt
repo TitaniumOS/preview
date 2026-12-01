@@ -68,6 +68,10 @@ install(TARGETS ${PROJECT_NAME} RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 titanium_add_translations(titanium-preview SOURCES src DESKTOP_FILES titanium-preview.desktop)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/titanium-preview.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 
+# The application's AppStream metainfo, so the software catalog
+# (the App Store) describes it.
+install(FILES org.titanium.preview.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
+
 if(BUILD_TESTING)
     add_subdirectory(tests)
 endif()
